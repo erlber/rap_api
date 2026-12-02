@@ -9,7 +9,7 @@ def hent_data():
 
 @app.route("/api/elev")
 def hent_elev():
-    return jsonify({"navn": "Pavlo"})
+    return jsonify({"navn": "Andrii"})
     
     
 app.run(host="0.0.0.0", port=8000, debug=True)
